@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-18
+
+### Security
+
+- 開発依存の Vite を 8.3.7 に更新しました（GHSA-p4f5-76q4-ffq7）。
+
 ## 2026-10-27
 
 ### Changed
